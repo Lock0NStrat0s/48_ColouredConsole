@@ -4,6 +4,7 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Hello, World!");
+        string response = ColouredConsoleLibrary.ColouredConsole.Prompt("who is you?");
+        ColouredConsoleLibrary.ColouredConsole.WriteLine(response, ConsoleColor.DarkRed);
     }
 }
